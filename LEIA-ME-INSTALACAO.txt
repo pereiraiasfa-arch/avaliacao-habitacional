@@ -1,0 +1,20 @@
+APLICAÇÃO INSTALÁVEL — AVALIAÇÃO HABITACIONAL
+
+O pacote contém uma Progressive Web App (PWA) com ícone próprio.
+
+REQUISITO IMPORTANTE
+A aplicação deve ser publicada num endereço HTTPS. Abrir diretamente index.html a partir da pasta de transferências não permite a instalação PWA completa.
+
+INSTALAÇÃO NO ANDROID
+1. Publique todos os ficheiros desta pasta no mesmo endereço HTTPS.
+2. Abra o endereço no Chrome, Edge ou Samsung Internet.
+3. Se aparecer o botão Instalar na aplicação, toque nesse botão.
+4. Em alternativa, abra o menu do navegador e escolha Instalar aplicação ou Adicionar ao ecrã principal.
+
+INSTALAÇÃO NO IPHONE/IPAD
+1. Abra o endereço HTTPS no Safari.
+2. Toque em Partilhar.
+3. Escolha Adicionar ao ecrã principal.
+4. Confirme o nome e toque em Adicionar.
+
+Não altere os nomes dos ficheiros. A aplicação funciona offline depois da primeira abertura e mantém registos e fotografias no navegador. Faça cópias de segurança regularmente.
